@@ -38,7 +38,7 @@ GPU: signum_layer.cu<br>
 
 <h3>Backward</h3>
 
-* Same as forward (gradients are computed based on binary weights)
+* Same as forward (gradients are computed with binary weights)
 * Weights' gradients can be updated and scaled
 * Update of weights' gradients: if the original weight is in range (-1, 1) the gradient is multiplied by sum of weight's kernel alfa  and 1/number of kernel weights otherwise it's multiplied just by 1/number of kernel weights 
 * Scale of weights' gradients: gradients are multiplied by number of kernel weights
