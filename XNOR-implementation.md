@@ -80,3 +80,5 @@ GPU: cudnn_binary_conv_layer.cpp, cudnn_binary_conv_layer.cu<br>
          scale_weight_diff: bool (default: true)
       }
     }
+
+* If scale_weight_diff is true and update_weight_diff is false it is the same as both these arguments were set to false
