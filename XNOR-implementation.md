@@ -1,5 +1,23 @@
 <h2>Signum</h2>
+
+<h3>Forward</h3>
+
+* Producce output of the same shape as input
+* Values of output are ones with same sign as values of input (zero has also sign)
+
+<h3>Backward</h3>
+
+* If value of input is in range (-1, 1) the gradient is passed otherwise the gradient is multiplied by zero
+
+<h3>Implementation</h3>
+
+CPU: signum_layer.cpp<br>
+GPU: signum_layer.cu<br>
+
 <h3>Usage</h3>
+
+* Cannot be used inplace (input is needed for backward pass)
+<p></p>
 
     layer {
       name: "name"
@@ -10,6 +28,18 @@
 
 
 <h2>Binary convolution</h2>
+
+<h3>Forward</h3>
+
+<h3>Backward</h3>
+
+<h3>Implementation</h3>
+
+CPU: binary_convolution_layer.cpp<br>
+GPU: cudnn_binary_convolution_layer.cpp, cudnn_binary_convolution_layer.cu<br>
+
+* GPU implementation works only with cuDNN, if cuDNN isn't avalible and GPU mode is set the CPU implementation is used
+
 <h3>Usage</h3>
 
     layer {
@@ -36,7 +66,7 @@
           }
       }
       binary_convolution_param {
-         update_weight_diff: bool
-         scale_weight_diff: bool  
+         update_weight_diff: bool (default: true)
+         scale_weight_diff: bool (default: true)
       }
     }
