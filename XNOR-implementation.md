@@ -31,6 +31,11 @@ GPU: signum_layer.cu<br>
 
 <h3>Forward</h3>
 
+* Same as caffe convolution but binary weights are computed and passed to convolution instead of the original
+* Binary weights are computed as copy sign of original weights to one, each kernel is then multiplied by it's alfa
+* Kernel's alfa is computed as mean of absolute values of kernel's weights 
+  
+
 <h3>Backward</h3>
 
 <h3>Implementation</h3>
