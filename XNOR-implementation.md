@@ -33,15 +33,19 @@ GPU: signum_layer.cu<br>
 
 * Same as caffe convolution but binary weights are computed and passed to convolution instead of the original
 * Binary weights are computed as copy sign of the original weights to one, each kernel is then multiplied by it's alfa
-* Kernel's alfa is computed as mean of absolute values of kernel's weights 
+* Kernel alfa is computed as mean of absolute values of kernel's weights 
   
 
 <h3>Backward</h3>
 
+* Same as forward
+* Gradients of weights can be updated and scaled
+* Update of weights gradients: if the original weight is in range (-1, 1) the gradient is multiplied by sum of weight's kernel alfa  and 1/number of kernel weights otherwise it's multiplied just by 1/number of kernel weights 
+
 <h3>Implementation</h3>
 
-CPU: binary_convolution_layer.cpp<br>
-GPU: cudnn_binary_convolution_layer.cpp, cudnn_binary_convolution_layer.cu<br>
+CPU: binary_conv_layer.cpp<br>
+GPU: cudnn_binary_conv_layer.cpp, cudnn_binary_conv_layer.cu<br>
 
 * GPU implementation works only with cuDNN, if cuDNN isn't avalible and GPU mode is set the CPU implementation is used
 
