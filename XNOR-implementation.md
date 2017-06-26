@@ -3,7 +3,7 @@
 <h3>Forward</h3>
 
 * Producce output of the same shape as input
-* Values of output are ones with same sign as values of input (zero has also sign)
+* Values of output are computed as copy sign of input values to one (zero has also sign)
 
 <h3>Backward</h3>
 
@@ -32,7 +32,7 @@ GPU: signum_layer.cu<br>
 <h3>Forward</h3>
 
 * Same as caffe convolution but binary weights are computed and passed to convolution instead of the original
-* Binary weights are computed as copy sign of original weights to one, each kernel is then multiplied by it's alfa
+* Binary weights are computed as copy sign of the original weights to one, each kernel is then multiplied by it's alfa
 * Kernel's alfa is computed as mean of absolute values of kernel's weights 
   
 
