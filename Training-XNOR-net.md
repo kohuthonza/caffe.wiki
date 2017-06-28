@@ -37,6 +37,22 @@ BIN_2xC128_P2_2xC256_P2_2xC512_P2_2xC1024_P2_FC4096_FC4096_FC10
 Visualization
 </a>
 
+<a href="https://gist.github.com/kohuthonza/294454405164041a07eaa85a6f0f283a">
+BIN_C128_3x2RES128_P2_FC1024_FC10_DROP30
+</a>
+|
+<a href="http://ethereon.github.io/netscope/#/gist/294454405164041a07eaa85a6f0f283a">
+Visualization
+</a>
+
+<a href="https://gist.github.com/kohuthonza/a9bba669ecd75392c57c81a3c1024b9a">
+BIN_C128_INC128_C128_P2_INC256_C256_P2_INC512_C512_P2_FC1024_FC1024_FC10_DROP30
+</a>
+|
+<a href="http://ethereon.github.io/netscope/#/gist/a9bba669ecd75392c57c81a3c1024b9a">
+Visualization
+</a>
+
 <a href="https://gist.github.com/kohuthonza/6605fa2839b0e1db86b0aec4de0175cb">
 BIN_C128_INC128RES128_C128_P2_INC256_C256_P2_FC1024_FC1024_FC10_DROP30
 </a>
