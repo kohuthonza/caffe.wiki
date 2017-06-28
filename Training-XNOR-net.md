@@ -21,6 +21,18 @@ Net consists of start block, multiple binary convolution blocks and end block
 
 <h3>Sample of XNOR net</h3>
 
+<a href="https://gist.github.com/kohuthonza/9b34214170cbd08c4647b042cd77048d">
+C16_P2_C32_P2_C64_P2_C128_P2_FC512_FC512_FC10
+</a>
+
+<a href="https://gist.github.com/kohuthonza/50b0bbcf3d400c9c1c73e161f4cd976c">
+BIN_2xC128_P2_2xC256_P2_2xC512_P2_2xC1024_P2_FC4096_FC4096_FC10
+</a>
+
+<a href="https://gist.github.com/kohuthonza/6605fa2839b0e1db86b0aec4de0175cb">
+BIN_C128_INC128RES128_C128_P2_INC256_C256_P2_FC1024_FC1024_FC10_DROP30
+</a>
+
 
 
 <h2>Weights' gradients modification</h2>
