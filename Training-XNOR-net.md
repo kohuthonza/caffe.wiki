@@ -1,6 +1,6 @@
 <h2>Net structure</h2>
 
-Net consists of start block, multiple binary convolution blocks and end block
+Net should consists of start block, multiple binary convolution blocks and end block
 
 <h3>Start block</h3>
 
