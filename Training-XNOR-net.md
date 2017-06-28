@@ -1,5 +1,7 @@
 <h2>Net structure</h2>
 
+Net consists of start block, multiple binary convolution blocks and end block
+
 <h3>Start block</h3>
 
 * Convolution -> BatchNorm -> ReLU
@@ -18,3 +20,5 @@
 * If ReLU is followed by BatchNorm, BatchNorm mustn't be inplace (ReLU need it's output for backward pass)
 
 <h2>Weights' gradients modification</h2>
+
+Setting weight_diff_update and weight_diff_scale to true is recommended. However nets with both these parameters set to false has very similar behavior. If only weight_diff_update is set the learning process is slowed down (SGD). 
