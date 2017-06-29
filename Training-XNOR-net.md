@@ -4,16 +4,16 @@ Net should consists of start block, multiple binary convolution blocks and end b
 
 <h3>Start block</h3>
 
-* Convolution -> BatchNorm -> ReLU
+* Convolution-BatchNorm-ReLU
 
 <h3>Binary block</h3>
 
-* BatchNorm -> Signum -> BinaryConvolution
-* BatchNorm -> Signum -> BinaryConvolution -> Pooling
+* BatchNorm-Signum-BinaryConvolution
+* BatchNorm-Signum-BinaryConvolution-Pooling
 
 <h3>End block</h3>
 
-* BatchNorm -> ReLU -> Conv
+* BatchNorm-ReLU-Conv
 
 <h3>Tips</h3>
 
