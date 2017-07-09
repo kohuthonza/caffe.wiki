@@ -34,3 +34,7 @@
 * --params, -p allows to use specific input and convolution parameters, has to be specified as string with following syntax "Input shape: H,W,C Conv params: kernelNumber,kernelSize,stride,pad"
 * --cpu, c set caffe CPU mode and test CPU version of layer (default GPU)
 * --verbose, -v print full input and output of layers (default false)
+
+<h3>Implementation</h3>
+
+* xnor_tests/test_binary_convolution_layer.py
