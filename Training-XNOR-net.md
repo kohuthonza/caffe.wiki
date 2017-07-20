@@ -3,8 +3,10 @@
 Net should consists of start block, multiple binary convolution blocks and end block
 
 <h3>Start block</h3>
+The network should not start directly with a binary layer. This would cause extensive loss of information - keep the first layer floating point. E.g.:
 
 * Convolution-BatchNorm-ReLU
+* Convolution-ReLU
 
 <h3>Binary block</h3>
 
