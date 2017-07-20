@@ -9,6 +9,7 @@ The network should not start directly with a binary layer. This would cause exte
 * Convolution-ReLU
 
 <h3>Binary block</h3>
+The behavior of a binary convolution layer is achieved by chaining Batch normalization, Signum, and BinaryConvolution layer. The Batch normalization centers the activations, Signum binarizes the activations, and, BinaryConvolution computes the convolution itself. Results of binary convolution are not binarized and can be pooled, concatenated, and subjected to elementwise operations as results of normal convolution.
 
 * BatchNorm-Signum-BinaryConvolution
 * BatchNorm-Signum-BinaryConvolution-Pooling
