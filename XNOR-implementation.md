@@ -1,5 +1,5 @@
 <h2>Signum</h2>
-
+Computes signum(x).
 <h3>Usage</h3>
 
 * Cannot be used inplace (input is needed for backward pass)
