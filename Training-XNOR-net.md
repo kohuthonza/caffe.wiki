@@ -15,7 +15,7 @@ The behavior of a binary convolution layer is achieved by chaining Batch normali
 * BatchNorm-Signum-BinaryConvolution-Pooling
 
 <h3>End block</h3>
-
+It is not a good idea to have a BinaryConvolution at the end of a network (e.g. providing the ods for a softmax layer). It may work, but it is better to use normal floating point convolution. E.g.:
 * BatchNorm-ReLU-Conv
 
 <h3>Tips</h3>
