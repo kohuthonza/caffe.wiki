@@ -84,4 +84,4 @@ GPU: signum_layer.cu<br>
 CPU: binary_conv_layer.cpp<br>
 GPU: cudnn_binary_conv_layer.cpp, cudnn_binary_conv_layer.cu<br>
 
-* GPU implementation works only with cuDNN, if cuDNN isn't avalible and GPU mode is set the CPU implementation is used
+* GPU implementation works only with cuDNN, if cuDNN isn't avalible and GPU mode is set, the CPU implementation is used.
