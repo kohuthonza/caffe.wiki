@@ -60,14 +60,14 @@ GPU: signum_layer.cu<br>
       }
     }
 
-* If scale_weight_diff is true and update_weight_diff is false it is the same as both these parameters were set to false (weights' gradients can only be scaled after they were updated)
+* If scale_weight_diff is true and update_weight_diff is false it is the same as if both these parameters were set to false (weights' gradients can only be scaled after they were updated).
 
 <h3>Forward</h3>
 
-* Same as caffe convolution but binary weights are computed and passed to convolution instead of the original weights
-* Binary weights are computed as signum of the original weights (zero is -1)
-* Output of binary convolution is multiplied by kernel alfas, each channel is multiplied by it's kernel alfa (one kernel creates one channel of output)
-* Kernel alfa is computed as mean of absolute values of kernel's weights 
+* Same as caffe convolution but binary weights are computed and passed to convolution instead of the original weights.
+* Binary weights are computed as signum of the original weights (zero is -1).
+* Output of binary convolution is multiplied by kernel alfas, each channel is multiplied by it's kernel alfa (one kernel creates one channel of output).
+* Kernel alfa is computed as mean of absolute values of kernel's weights .
   
 
 <h3>Backward</h3>
